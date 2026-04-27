@@ -1,0 +1,35 @@
+body{
+    font-family:arial,sans-serif;
+    text-align: center;
+    background-color:#e7dbdb;
+}
+
+h1{
+    color:#222;
+}
+
+#image{
+    width:600px;
+    height: 350px;
+    border:3px solid black;
+    margin:20px auto;
+    background-color: #ddd;
+    background-size: cover;
+    background-position: center;
+    line-height: 350px;
+    font-size: 22px; 
+    color:green;
+}
+
+.galerie img{
+    width: 150px;
+    height: 100px;
+    margin:10px;
+    border: 3px solid transparent;
+    cursor:pointer;
+}
+
+.galerie img:hover,
+.galerie img:focus{
+    border:3px solid blue;
+}

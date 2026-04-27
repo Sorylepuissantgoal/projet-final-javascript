@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Galerie de photos</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body onload="ajouterTabFocus()">
+        <h1>Ma galerie photos</h1>
+
+        <div id="image">
+            Passez la souris ou utilisez le clavier sur une image.
+        </div>
+
+        <div class="galerie">
+            <img src="christiano.jpg" alt="Christian Ronaldo" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img src="jordan.jpg" alt="Michel jordan" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img src="messi.jpg" alt="Leo Messi" onmouseover="upDate(this)" onmouleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img src="michel jackson.jpg" alt="Michel jason" onmouseover="upDate(this)" onmouleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img src="rihanna.jpg" alt="la belle Rihanna" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+            <img src="ronaldinho.jpg" alt="ronaldinho" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
